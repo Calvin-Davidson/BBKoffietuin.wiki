@@ -41,7 +41,7 @@ Wanneer er een error of bugg is in develop die snel gefixed moet worden kan dit 
 
 Branch format:
 ID is alleen nodig als er een trello ticket voor is.
-{type}{#id}_BranchUitleg
+{type}{#id}/BranchUitleg
 
 Type
 
@@ -53,9 +53,9 @@ hotfix	Hotfix
 	Als er een fout is die snel opgelost moet worden maar je een hotfix aan.
 
 #### Examples:
-feature#12_FlyingDemonEnemy
+feature#12/FlyingDemonEnemy
 
-hotfix_LevelLoadingError
+hotfix/LevelLoadingError
 
 ## Creating a new branch
 In github desktop selecteer je het project, en zorg dat je op de Develop branch zit
