@@ -9,7 +9,7 @@ Welke assets worden gecommit? en wat houden jullie buiten je repo?
 Hoe gaan jullie om met grote files?
 
 
-### Git workflow
+### Git Workflow
 - Branch types
 ### Branch naming
 - Format uitleg
@@ -26,7 +26,8 @@ Hoe gaan jullie om met grote files?
 - In github
 
 
-## Gitflow
+
+## Git Workflow
 #### Master
 De master branch ook wel de Main branch, hier moet je nooit naar committen. Deze branch is alleen voor het eind project bedoeld.
 #### Develop
