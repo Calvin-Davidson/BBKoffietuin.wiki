@@ -5,11 +5,9 @@ A Magical Forest Adventure: The story takes the child through a mystical forest 
 
 Welkom in het magische bos, waar een schat verborgen ligt die al generaties lang beschermd wordt door een reeks magische codes. Mijn naam is Fenna en ik ben de bosfee die je zal begeleiden in je zoektocht naar de schat.
 
-Navigeer door het dichte gebladerte van het bos en overwin de vele uitdagingen die je onderweg zult tegenkomen. Van prachtige watervallen tot kronkelige bospaden en velden vol wilde bloemen, je reis zal vol avontuur zijn.
+Navigeer door het dichte gebladerte van het bos en overwin de vele uitdagingen die je onderweg zult tegenkomen. Van kronkelige bospaden tot velden vol wilde bloemen, Je reis zal vol uitdagingen zijn, maar laat je niet ontmoedigen. Doorzettingsvermogen is de sleutel tot het vinden van de schat en ik zal er altijd zijn om je te helpen bij obstakels die je tegenkomt.
 
-Pas op voor de listige elfjes en de ondeugende kabouters die je op de verkeerde weg willen sturen. En let op de trollen die in de rivier wonen en niet van ongenode gasten houden.
-
-Maar geef niet op, want als je de codes kunt kraken en de schat kunt vinden, zul je beloond worden met de grootste schat die het bos ooit heeft gekend. Onderweg kom je misschien vriendelijke boswezens tegen die je willen helpen in je zoektocht.
+Als dit je lukt zul je beloond worden met de grootste schat die het bos ooit heeft gekend.
 
 ### Modulair parts
 
