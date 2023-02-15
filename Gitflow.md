@@ -54,6 +54,7 @@ hotfix	Hotfix
 
 #### Examples:
 feature#12_FlyingDemonEnemy
+
 hotfix_LevelLoadingError
 
 ## Creating a new branch
