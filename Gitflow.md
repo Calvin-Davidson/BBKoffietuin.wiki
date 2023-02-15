@@ -27,7 +27,6 @@ Hoe gaan jullie om met grote files?
 
 
 ## Gitflow
-1.1 Branch types
 #### Master
 De master branch ook wel de Main branch, hier moet je nooit naar committen. Deze branch is alleen voor het eind project bedoeld.
 #### Develop
