@@ -11,8 +11,8 @@ Pas op voor de listige elfjes en de ondeugende kabouters die je op de verkeerde 
 
 Maar geef niet op, want als je de codes kunt kraken en de schat kunt vinden, zul je beloond worden met de grootste schat die het bos ooit heeft gekend. Onderweg kom je misschien vriendelijke boswezens tegen die je willen helpen in je zoektocht.
 
-### Modulair parts
+#### Modulair parts
 
 
-### Game parts
+#### Game parts
 
