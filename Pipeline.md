@@ -17,5 +17,19 @@ Denk ook aan implementatie van de animaties , bijhorende effecten en scripts
 
 Is er nog een lead artist die controleert of het juist in de game zit??
 
+# Pipeline
 
-etc...
+## Art
+### Animations
+
+## Scripts
+### Gameplay
+### Tools
+[persoon] schrijft een tool in Unity en pushed deze branch.
+[persoon(en)] testen deze tool of het gebruikers-vriendelijk is.
+
+## Sound
+### Sound effects
+### Voice over / Narration
+[persoon] bereid een script voor over wat er ingesproken moet worden.
+[persoon2] record hunzelf en spreken het voorbereide script in
