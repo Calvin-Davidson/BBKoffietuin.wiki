@@ -58,7 +58,7 @@ feature#12_FlyingDemonEnemy
 hotfix_LevelLoadingError
 
 ## Creating a new branch
-In github desktop selecteer de Mythe project, en zorg dat je op de Develop branch zit
+In github desktop selecteer je het project, en zorg dat je op de Develop branch zit
 
 ![Afbeelding1](https://user-images.githubusercontent.com/53999981/218985253-2c0a6e2f-824f-4b18-8b7e-45cdafa9faa7.png)
 
