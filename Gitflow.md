@@ -41,6 +41,7 @@ Wanneer er een error of bugg is in develop die snel gefixed moet worden kan dit 
 
 Branch format:
 ID is alleen nodig als er een trello ticket voor is.
+
 {type}{#id}/BranchUitleg
 
 Type
