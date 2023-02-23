@@ -58,10 +58,8 @@ sequenceDiagram
   Programmeur->>Programmeur: Maak pull-request
   AndereProgrammeur->>Programmeur: Controlleerd code
   alt Controles succesvol?
-    AndereProgrammeur-->>Programmeur: Goedkeuren
     Programmeur->>Programmeur: Samenvoegen met develop branch
   else Controles niet succesvol
-    AndereProgrammeur-->>Programmeur: Niet goedkeuren
     Programmeur->>Programmeur: Maak aanpassingen
     AndereProgrammeur->>Programmeur: herhaal controle 
   end
