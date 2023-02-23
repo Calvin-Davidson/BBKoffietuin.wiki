@@ -23,7 +23,7 @@ Voor de ontwikkeling van de volgende onderdelen wordt de volgende pipeline gebru
 
  <li>Game Mechanics: Dit omvat alle regels, systemen en mechanismen die de gameplay definiëren, zoals beweging, physics, AI, score tracking en progressie, sound player.</li>
 
- <li>Tools: </li>
+ <li>Tools: zijn programma's of hulpmiddelen die gebruikt worden om het spel te maken of aan te passen. Dit omvat bijvoorbeeld route- en kaartmakers, scriptingtools, texture en model editors, enzovoort.</li>
 </ul>
 
 #### Volgorde: 
