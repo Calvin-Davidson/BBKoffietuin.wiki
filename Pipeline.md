@@ -87,11 +87,9 @@ sequenceDiagram
 
 <li>Verkrijg of creëer de audio.</li>
 
-<li>Laat de audio controleren door één of meerdere personen, ongeacht of het een artist, programmeur of een andere professional is. Het is belangrijk om op zijn minst het volgende te controleren:</li>
+<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. en zo nodig audio clips scheiden</li>
 
 <li>Voeg de audio toe aan Unity en link het aan de juiste componenten.</li>
-
-<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. </li>
 
 <li>Maak een pull request om het naar de 'develop' branch te sturen. </li>
 
@@ -102,6 +100,7 @@ sequenceDiagram
 <li>Grootte van de audio (geen exact getal, maar controleer of het niet onnodig groot is)</li>
 <li>Zijn de verwijzingen naar de componenten correct?</li>
 <li>Mocht de audio tekst bevatten klopt de tekst en past de tekst bij de rest van de game / app</li>
+<li>Controleer of de audio aan de naming convention voldoet</li>
 </ul>
 hierbij is het belangerijk om te weten dat connecties tussen componenten, file size en andere dingen gericht op hardware of code door een programmeur of iemand met ervaring word gecontrolleerd daar in tegen kan audio door iedereen worden gecontrolleerd zolang die persoon niet toondoof is. 
 </li>
@@ -117,8 +116,8 @@ sequenceDiagram
   
   Developer->>+Developer: Stel vast welke audio je nodig hebt
   Developer->>+Developer: Verkrijg of creëer de audio.
-  Developer->>+Developer: Voeg de audio toe aan Unity en link het aan de juiste componenten.
   Developer->>+Developer: Tweak de audio op volume, pitch en andere relevante parameters.
+  Developer->>+Developer: Voeg de audio toe aan Unity en link het aan de juiste componenten.
   Developer->>+Reviewer: Maak een pull request om het naar de 'develop' branch te sturen.
   Reviewer->>+Reviewer: Controleer de pull request.
   Reviewer->>-Developer: Keurt de pull request goed of vraagt om wijzigingen.
