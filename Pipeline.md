@@ -14,7 +14,39 @@ Note right of Persoon1: note example
 ```
 
 ## Scripts
-### Gameplay
+Voor de ontwikkeling van de volgende onderdelen wordt de volgende pipeline gebruikt. Alles na punt 4 is echter alleen van toepassing op het samenvoegen naar de 'develop' branch. De 'develop' branch mag worden samengevoegd met alle andere branches, maar alle andere branches mogen niet worden samengevoegd met andere branches of subbranches krijgen.
+
+#### Onderdelen:
+
+<ul>
+ <li>User Interface (UI): Dit omvat alle aspecten van de interface waarmee de gebruiker interactie heeft, zoals menu's, knoppen, lay-outs, tekst en feedback voor acties.</li>
+
+ <li>Game Mechanics: Dit omvat alle regels, systemen en mechanismen die de gameplay definiëren, zoals beweging, physics, AI, score tracking en progressie, sound player.
+
+</li>
+</ul>
+
+#### Volgorde: 
+
+<ul>
+<li>De programmeur stelt vast welke onderdelen er gemaakt moeten worden en splitst deze op in afzonderlijke componenten. Dit wordt gedaan om de pull-request relatief klein te houden en om beter na te denken over het single responsibility principle. Indien nodig kan er overleg plaatsvinden over het opsplitsen van de componenten.</li>
+
+<li>De programmeur bepaalt de volgorde waarin de onderdelen worden gemaakt, rekening houdend met scriptverbindingen. Een voorbeeld hiervan kan zijn (als de mapDrawer de locatie van de user nodig heeft schrijf je dus eerst de gps components)</li>
+
+<li>De programmeur schrijft elk onderdeel afzonderlijk.
+Zodra een onderdeel klaar is, wordt er een pull-request van gemaakt. Dit wordt gecontroleerd door een andere programmeur die er niet of het minst aan heeft gewerkt. Er wordt gekeken naar de volgende onderdelen:
+<ul>
+<li>Conventies voor benaming</li>
+<li>Leesbaarheid</li>
+<li>Single responsibility</li>
+</ul>
+</li>
+
+<li>Zodra alles is gecontroleerd, wordt de pull-request goedgekeurd of worden er wijzigingen aangevraagd die moeten worden aangebracht voordat het kan worden goedgekeurd.</li>
+
+<li>Als de pull-request is goedgekeurd, kan deze worden samengevoegd met de develop branch. Als de request niet is goedgekeurd, wordt het proces vanaf stap 4 herhaald nadat de wijzigingen zijn aangebracht.</li>
+</ul>
+
 ```mermaid
 sequenceDiagram
 actor Persoon1
@@ -23,17 +55,6 @@ actor Persoon(en)
 Persoon1->>Persoon(en): Schrijft een feature in Unity
 Persoon(en)-->>Persoon1: Feature word getest
 Note left of Persoon(en): Dit gebeurt door interne en externe personen
-Persoon1->>Unity: Pushed de branch
-```
-
-### Tools
-```mermaid
-sequenceDiagram
-actor Persoon1
-actor Persoon(en)
-
-Persoon1->>Persoon(en): Schrijft een tool in Unity
-Persoon(en)-->>Persoon1: Test(en) de tool voor gebruiksvriendelijkheid
 Persoon1->>Unity: Pushed de branch
 ```
 
