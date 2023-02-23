@@ -49,8 +49,8 @@ Zodra een onderdeel klaar is, wordt er een pull-request van gemaakt. Dit wordt g
 
 ```mermaid
 sequenceDiagram
-  participant Programmeur
-  participant AndereProgrammeur
+  actors Programmeur
+  actors AndereProgrammeur
   Programmeur->>Programmeur: Stel onderdelen vast
   Programmeur->>Programmeur: Split op in componenten
   Programmeur->>Programmeur: Bepaal de volgorde
