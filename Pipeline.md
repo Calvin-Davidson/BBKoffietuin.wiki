@@ -56,7 +56,7 @@ sequenceDiagram
   Programmeur->>Programmeur: Bepaal de volgorde
   Programmeur->>Programmeur: Schrijf elk onderdeel afzonderlijk
   Programmeur->>Programmeur: Maak pull-request
-  AndereProgrammeur->>Programmeur: Code controlle 
+  AndereProgrammeur->>Programmeur: Controlleerd code
   alt Controles succesvol?
     AndereProgrammeur-->>Programmeur: Goedkeuren
     Programmeur->>Programmeur: Samenvoegen met develop branch
