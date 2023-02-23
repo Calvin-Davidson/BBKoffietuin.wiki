@@ -65,7 +65,7 @@ sequenceDiagram
   end
 ```
 
-## Sound
+## Sound & Audio
 
 #### Onderdelen
 
@@ -101,6 +101,7 @@ sequenceDiagram
 <li>Wordt de audio op passende wijze weergegeven, afhankelijk van het type geluid en de context waarin het wordt gebruikt, en is de balans tussen verschillende geluiden binnen de game evenwichtig?</li>
 <li>Grootte van de audio (geen exact getal, maar controleer of het niet onnodig groot is)</li>
 <li>Zijn de verwijzingen naar de componenten correct?</li>
+<li>Mocht de audio tekst bevatten klopt de tekst en past de tekst bij de rest van de game / app</li>
 </ul>
 hierbij is het belangerijk om te weten dat connecties tussen componenten, file size en andere dingen gericht op hardware of code door een programmeur of iemand met ervaring word gecontrolleerd daar in tegen kan audio door iedereen worden gecontrolleerd zolang die persoon niet toondoof is. 
 </li>
