@@ -66,28 +66,67 @@ sequenceDiagram
 ```
 
 ## Sound
-### Sound effects
+
+#### Onderdelen
+
+<ul>
+
+<li>Environment: Dit omvat passende omgevingsgeluiden, zoals bijvoorbeeld stadsgeluiden, natuurlijke omgevingsgeluiden (bijvoorbeeld vogelgezang, waterstromen, regen), machinegeluiden, weersomstandigheden (bijvoorbeeld onweer), enzovoort. </li>
+
+<li>Interactie: Dit omvat gepaste interactiegeluiden voor bijvoorbeeld het oppakken van voorwerpen, schieten, het openen en sluiten van deuren, voetstappen, enzovoort.</li>
+
+<li>Interface UI: Dit omvat passende interfacegeluiden zoals bijvoorbeeld het klikken op knoppen, het selecteren van items, notificatiegeluiden, enzovoort.</li>
+
+</ul>
+
+#### Volgorde: 
+
+<ul>
+
+<li>Bepaal welke audio nodig is voor de feature.</li>
+
+<li>Verkrijg of creëer de audio.</li>
+
+<li>Laat de audio controleren door één of meerdere personen, ongeacht of het een artist, programmeur of een andere professional is. Het is belangrijk om op zijn minst het volgende te controleren:</li>
+
+<li>Voeg de audio toe aan Unity en link het aan de juiste componenten.</li>
+
+<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. </li>
+
+<li>Maak een pull request om het naar de 'develop' branch te sturen. </li>
+
+<li>Controleer de pull request, waarbij het volgende wordt gecontroleerd:
+<ul>
+<li>Klinkt de audio goed? en hoe is de samenhang met andere audio.</li>
+<li>Wordt de audio op passende wijze weergegeven, afhankelijk van het type geluid en de context waarin het wordt gebruikt, en is de balans tussen verschillende geluiden binnen de game evenwichtig?</li>
+<li>Grootte van de audio (geen exact getal, maar controleer of het niet onnodig groot is)</li>
+<li>Zijn de verwijzingen naar de componenten correct?</li>
+</ul>
+hierbij is het belangerijk om te weten dat connecties tussen componenten, file size en andere dingen gericht op hardware of code door een programmeur of iemand met ervaring word gecontrolleerd daar in tegen kan audio door iedereen worden gecontrolleerd zolang die persoon niet toondoof is. 
+</li>
+
+<li>Als de pull request is goedgekeurd, kan deze worden gemerged met de 'develop' branch. Als de pull request niet wordt goedgekeurd, dienen de gegeven feedbackpunten te worden verwerkt en moet de 'controleprocedure' opnieuw worden uitgevoerd.</li>
+
+</ul>
+
 ```mermaid
 sequenceDiagram
-actor Persoon1
+  participant Developer
+  participant Reviewer
+  
+  Developer->>+Developer: Stel vast welke audio je nodig hebt
+  Developer->>+Developer: Verkrijg of creëer de audio.
+  Developer->>+Developer: Voeg de audio toe aan Unity en link het aan de juiste componenten.
+  Developer->>+Developer: Tweak de audio op volume, pitch en andere relevante parameters.
+  Developer->>+Reviewer: Maak een pull request om het naar de 'develop' branch te sturen.
+  Reviewer->>+Reviewer: Controleer de pull request.
+  Reviewer->>-Developer: Keurt de pull request goed of vraagt om wijzigingen.
+alt Controles succesvol?
+    Reviewer->>Developer: Samenvoegen met develop branch
+  else Controles niet succesvol
+    Developer->>Developer: Maak aanpassingen
+    Developer->>Reviewer: Vraag controle aan
+    Reviewer->>Developer:  controlleer opnieuw. 
+  end
 
-Persoon1->>Persoon1: Zoekt online naar bruikbare audio
-Persoon1->>Persoon1: Edit audio waar nodig
-Persoon1->>Unity: Levert Audio aan
-Note left of Unity: conventions worden behandeld aan de hand van de gitflow
-```
-
-### Voice-over / Narration
-```mermaid
-sequenceDiagram
-actor Persoon1
-actor Persoon2
-actor Persoon3
-actor Persoon4
-
-Persoon1->>Persoon2: bereid een script voor over wat er ingesproken moet worden
-Persoon2->>Persoon3: record hunzelf en spreken het voorbereide script in
-Persoon3->>Persoon4: edit de audio tot goede qualiteit en volume
-Persoon4->>Unity: Levert audio aan
-Note left of Unity: conventions worden behandeld aan de hand van de gitflow
 ```
