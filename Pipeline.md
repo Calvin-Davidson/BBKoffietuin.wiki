@@ -112,8 +112,8 @@ hierbij is het belangerijk om te weten dat connecties tussen componenten, file s
 
 ```mermaid
 sequenceDiagram
-  participant Developer
-  participant Reviewer
+  actor Developer
+  actor Reviewer
   
   Developer->>+Developer: Stel vast welke audio je nodig hebt
   Developer->>+Developer: Verkrijg of creëer de audio.
