@@ -56,9 +56,7 @@ sequenceDiagram
   Programmeur->>Programmeur: Bepaal de volgorde
   Programmeur->>Programmeur: Schrijf elk onderdeel afzonderlijk
   Programmeur->>Programmeur: Maak pull-request
-  AndereProgrammeur->>Programmeur: Controlleer Conventies voor benaming
-  AndereProgrammeur->>Programmeur: Controlleer Leesbaarheid
-  AndereProgrammeur->>Programmeur: Controlleer Single responsibility
+  AndereProgrammeur->>Programmeur: Code controlle 
   alt Controles succesvol?
     AndereProgrammeur-->>Programmeur: Goedkeuren
     Programmeur->>Programmeur: Samenvoegen met develop branch
@@ -67,7 +65,6 @@ sequenceDiagram
     Programmeur->>Programmeur: Maak aanpassingen
     AndereProgrammeur->>Programmeur: herhaal controle 
   end
-  Programmeur->>Programmeur: Klaar
 ```
 
 ## Sound
