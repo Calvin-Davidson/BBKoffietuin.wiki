@@ -21,9 +21,9 @@ Voor de ontwikkeling van de volgende onderdelen wordt de volgende pipeline gebru
 <ul>
  <li>User Interface (UI): Dit omvat alle aspecten van de interface waarmee de gebruiker interactie heeft, zoals menu's, knoppen, lay-outs, tekst en feedback voor acties.</li>
 
- <li>Game Mechanics: Dit omvat alle regels, systemen en mechanismen die de gameplay definiëren, zoals beweging, physics, AI, score tracking en progressie, sound player.
+ <li>Game Mechanics: Dit omvat alle regels, systemen en mechanismen die de gameplay definiëren, zoals beweging, physics, AI, score tracking en progressie, sound player.</li>
 
-</li>
+ <li>Tools: </li>
 </ul>
 
 #### Volgorde: 
