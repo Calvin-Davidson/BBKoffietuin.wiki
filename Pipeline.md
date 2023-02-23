@@ -49,13 +49,25 @@ Zodra een onderdeel klaar is, wordt er een pull-request van gemaakt. Dit wordt g
 
 ```mermaid
 sequenceDiagram
-actor Persoon1
-actor Persoon(en)
-
-Persoon1->>Persoon(en): Schrijft een feature in Unity
-Persoon(en)-->>Persoon1: Feature word getest
-Note left of Persoon(en): Dit gebeurt door interne en externe personen
-Persoon1->>Unity: Pushed de branch
+  participant Programmeur
+  participant AndereProgrammeur
+  Programmeur->>Programmeur: Stel onderdelen vast
+  Programmeur->>Programmeur: Split op in componenten
+  Programmeur->>Programmeur: Bepaal de volgorde
+  Programmeur->>Programmeur: Schrijf elk onderdeel afzonderlijk
+  Programmeur->>Programmeur: Maak pull-request
+  AndereProgrammeur->>Programmeur: Controlleer Conventies voor benaming
+  AndereProgrammeur->>Programmeur: Controlleer Leesbaarheid
+  AndereProgrammeur->>Programmeur: Controlleer Single responsibility
+  alt Controles succesvol?
+    AndereProgrammeur-->>Programmeur: Goedkeuren
+    Programmeur->>Programmeur: Samenvoegen met develop branch
+  else Controles niet succesvol
+    AndereProgrammeur-->>Programmeur: Niet goedkeuren
+    Programmeur->>Programmeur: Maak aanpassingen
+    AndereProgrammeur->>Programmeur: herhaal controle 
+  end
+  Programmeur->>Programmeur: Klaar
 ```
 
 ## Sound
@@ -70,7 +82,7 @@ Persoon1->>Unity: Levert Audio aan
 Note left of Unity: conventions worden behandeld aan de hand van de gitflow
 ```
 
-### Voice over / Narration
+### Voice-over / Narration
 ```mermaid
 sequenceDiagram
 actor Persoon1
