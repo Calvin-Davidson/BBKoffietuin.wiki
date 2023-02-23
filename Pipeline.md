@@ -87,7 +87,7 @@ sequenceDiagram
 
 <li>Verkrijg of creëer de audio.</li>
 
-<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. en zo nodig audio clips scheiden</li>
+<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. en zo nodig audio clips splitst</li>
 
 <li>Voeg de audio toe aan Unity en link het aan de juiste componenten.</li>
 
