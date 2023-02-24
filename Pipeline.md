@@ -46,7 +46,7 @@ sequenceDiagram
     Artiest->>+Artiest: Verwerkt feedback
     Artiest->>+Artiest: Voegt art in game scene in om te testen (optioneel)
     Artiest->>+Artiest: Voegt art toe aan branch
-    Artiest->>+Artiest: Maakt pull request aan
+    Artiest->>+Programmeurs: Maakt pull request aan
     Programmeurs->>Artiest: Controleerd art
     alt Controles succesvol?
       Programmeurs->>Programmeurs: Samenvoegen met develop branch
