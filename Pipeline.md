@@ -6,7 +6,7 @@ Voor de ontwikkeling van so called “art” onderdelen word de volgende pipelin
 #### Onderdelen:
 <ul>
 <li>3D-modellen, inclusief alle bijbehorende componenten, zoals textures, animaties en andere elementen</li>
-<li>2D sprites, bestaande uit alle 2D-elementen, zoals textures, characters, sprites, uv-maps, normal-maps en animaties in sprite-sheet formaat.</li>
+<li>2D sprites, bestaande uit alle 2D-elementen, zoals textures, characters, sprites, en animaties in sprite-sheet formaat.</li>
 <li>Effecten, waaronder alle soorten effecten, zoals particle systems, SFX en shaders.</li>
 </ul>
 
@@ -37,8 +37,23 @@ Voor de ontwikkeling van so called “art” onderdelen word de volgende pipelin
 	
 ```mermaid
 sequenceDiagram
-actor Persoon1
-actor Persoon2
+    actor Artiest
+    actor Programmeurs
+
+    Artiest->>+Artiest: Bepaalt wat en hoe iets gemaakt moet worden
+    Artiest->>+Programmeurs: Stuurt art per onderdeel door
+    Programmeurs->>+Artiest: Implementeert placeholder en geeft feedback
+    Artiest->>+Artiest: Verwerkt feedback
+    Artiest->>+Artiest: Voegt art in game scene in om te testen (optioneel)
+    Artiest->>+Artiest: Voegt art toe aan branch
+    Artiest->>+Artiest: Maakt pull request aan
+    Programmeurs->>Artiest: Controleerd art
+    alt Controles succesvol?
+      Programmeurs->>Programmeurs: Samenvoegen met develop branch
+    else Controles niet succesvol
+      Artiest->>Artiest: Maakt aanpassingen
+      Artiest->>Artiest: herhaalt controle 
+    end
 ```
 
 ## Scripts
