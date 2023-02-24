@@ -1,16 +1,47 @@
 # Pipeline
 
 ## Art
-### Animations
-### Models
-### Etc..
+Voor de ontwikkeling van so called “art” onderdelen word de volgende pipeline aangehouden voor het aanmaken en het toevoegen 
+
+#### Onderdelen:
+<ul>
+<li>3d Models</li>
+<li>3d Animated models</li>
+<li>2d Sprites</li>
+<li>2d Characters</li>
+<li>2d Animated sprites</li>
+<li>IDK WAT VOOR ART ER ALLEMAAL IS.</li>
+</ul>
+
+#### Volgorde:
+<ul>
+<li>De artiest bepaalt wat er gemaakt moet worden en hoe het gemaakt gaat worden (welke software, 3D of 2D, animaties, geen animaties, enzovoort).</li>
+
+<li>De artiest bepaalt in welke volgorde iets gemaakt moet worden. Een voorbeeld hiervan is dat je eerst het 3D-model maakt voordat je animaties toevoegt.</li>
+
+<li>De artiest maakt de art in de bedachte volgorde en stuurt deze per onderdeel door indien nodig, zodat het mogelijk als placeholder kan worden gebruikt door de programmeurs. Door het doorsturen is er ook de mogelijkheid voor feedback, indien aanwezig.</li>
+
+<li>Nadat de art klaar is, kan er een branch worden aangemaakt op GitHub. Hierbij wordt de gitflow-methode aangehouden en wordt de art toegevoegd. Als de artiest weet hoe, kan de art ook meteen in de game scene worden verwerkt. Anders wordt het later gedaan door iemand met ervaring. Als het kleine bestanden zijn, kan het rechtstreeks naar een andere ontwikkelaar worden gestuurd en kan het direct in de feature branch worden gebruikt.</li>
+
+<li>Ongeacht of de art al in de game zit, kan er een pull request worden aangemaakt om het naar de ontwikkelomgeving te mergen. Iemand met ervaring kan later een branch maken om het toe te voegen aan de game als dat nog niet is gebeurd of als het niet is gelukt.</li>
+
+<li>De pull request wordt gecontroleerd in een review, waarbij het volgende wordt gecheckt:
+<ul>
+<li>Past de art bij de rest van de game?</li>
+<li>Is de grootte van de art-bestanden niet onnodig groot?</li>
+<li>Is de naamgevingsconventie van de art correct?</li>
+<li>Is de art op de juiste plek in de mappenstructuur geplaatst?</li>
+<li>Is de art compleet? Kan het worden gebruikt of ontbreekt er iets cruciaals?</li>
+</ul>
+</li>
+
+<li>Als de pull request is goedgekeurd, kan het worden gemerged naar de ontwikkelomgeving door iemand met ervaring om merge-fouten te voorkomen. Als de pull request niet is goedgekeurd, moet de gegeven feedback worden verwerkt of met overleg worden genegeerd. Vervolgens moet de art worden gepusht en gecontroleerd en worden de stappen herhaald.</li>
+</ul>
+	
 ```mermaid
 sequenceDiagram
 actor Persoon1
 actor Persoon2
-
-Persoon1->>Persoon2: Example example
-Note right of Persoon1: note example
 ```
 
 ## Scripts
