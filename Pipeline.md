@@ -5,12 +5,9 @@ Voor de ontwikkeling van so called “art” onderdelen word de volgende pipelin
 
 #### Onderdelen:
 <ul>
-<li>3d Models</li>
-<li>3d Animated models</li>
-<li>2d Sprites</li>
-<li>2d Characters</li>
-<li>2d Animated sprites</li>
-<li>IDK WAT VOOR ART ER ALLEMAAL IS.</li>
+<li>3D-modellen, inclusief alle bijbehorende componenten, zoals textures, animaties en andere elementen</li>
+<li>2D sprites, bestaande uit alle 2D-elementen, zoals textures, characters, sprites, uv-maps, normal-maps en animaties in sprite-sheet formaat.</li>
+<li>Effecten, waaronder alle soorten effecten, zoals particle systems, SFX en shaders.</li>
 </ul>
 
 #### Volgorde:
