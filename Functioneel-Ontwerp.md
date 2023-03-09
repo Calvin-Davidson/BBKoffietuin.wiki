@@ -3,7 +3,7 @@
 Het concept is om een boswandeling meer interactief te maken voor kinderen tussen de 4 en 12 jaar. Om de boswandeling meer interactief te maken word er via de telefoon van de gebruiker met audio een verhaal verteld. Dit verhaal word verteld door een bosfee en een karakter wat het bos moet representeren. Aan het einde van de wandeling is er een beloning te verkrijgen, maar om deze beloning te verkrijgen moet de speler verschillende minigames doen. Al deze minigames worden geïntroduceerd door het ‘bos’ karakter. En terwijl je op route bent tussen de verschillende minigames zal je begeleid worden door de bosfee. Deze minigames zijn als volgt:
 <ul>
 <li> De eerste minigame is een game waar de speler binnen een bepaalde tijd verschillende objecten die in het bos voorkomen moet verzamelen. Uiteindelijk al is de tijd voorbij dan zullen de ouders/verzorger bepalen wie de meeste verschillende objecten heeft verzameld. </li>
-<li> Voor de tweede minigame moeten de spelers inclusief de ouders/verzorgers om en om bij de telefoon een verhaal in te spreken. Dit verhaal word nadat iedere speler iets heeft ingesproken aan elkaar geplakt om een geheel nieuw verhaal te creëren.</li>
+<li> Voor de tweede minigame moeten de spelers een quiz spelen. Hierin worden verschillende vragen gesteld over het bos en verschillende dieren die daar leven. Als de speler genoeg vragen juist heeft beantwoord dan mag de speler weer verder de route volgen op weg naar een nieuwe minigame. </li>
 <li> De laatste minigame moeten de spelers een foto maken van zichzelf. Deze foto word dan opgeslagen zodat je altijd weer kan terugdenken aan dit moment.</li>
 </ul>
 
