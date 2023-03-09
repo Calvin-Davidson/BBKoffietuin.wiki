@@ -130,11 +130,11 @@ Voor de ontwikkeling van de volgende onderdelen wordt de volgende pipeline gebru
 #### Volgorde: 
 
 <ol>
-<li>De programmeur stelt vast welke onderdelen er gemaakt moeten worden en splitst deze op in afzonderlijke componenten. Dit wordt gedaan om de pull-request relatief klein te houden en om beter na te denken over het single responsibility principle. Indien nodig kan er overleg plaatsvinden over het opsplitsen van de componenten.</li>
+<li>De programmeur stelt vast welke onderdelen er gemaakt moeten worden door te kijken naar de verschillende ToDo's op de Trello en splitst deze op in afzonderlijke componenten. Dit wordt gedaan om de pull-request relatief klein te houden en om beter na te denken over het single responsibility principle. Indien nodig kan er overleg plaatsvinden over het opsplitsen van de componenten.</li>
 
 <li>De programmeur bepaalt de volgorde waarin de onderdelen worden gemaakt, rekening houdend met scriptverbindingen. Een voorbeeld hiervan kan zijn (als de mapDrawer de locatie van de user nodig heeft schrijf je dus eerst de gps components)</li>
 
-<li>De programmeur schrijft elk onderdeel afzonderlijk.
+<li>De programmeur schrijft elk onderdeel afzonderlijk. Deze onderdelen worden geschreven in Jetbrains Rider.
 Zodra een onderdeel klaar is, wordt er een pull-request van gemaakt. Dit wordt gecontroleerd door een andere programmeur die er niet of het minst aan heeft gewerkt. Er wordt gekeken naar de volgende onderdelen:
 <ul>
 <li>Conventies voor benaming</li>
@@ -184,11 +184,11 @@ sequenceDiagram
 
 <ol>
 
-<li>Bepaal welke audio nodig is voor de feature.</li>
+<li>Kijk naar de Trello om te zien welke feature welke audio nodig heeft.</li>
 
-<li>Verkrijg of creëer de audio.</li>
+<li>Verkrijg de audio doormiddel van online clips op te zoeken of maak deze zelf met een microfoon in een stille ruimte om zo zuiver mogelijke audio te krijgen.</li>
 
-<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. en zo nodig audio clips splitst</li>
+<li>Tweak de audio op volume, pitch (bijvoorbeeld: toonhoogte), en andere relevante parameters. En zo nodig audio clips splitst. Deze dingen worden gedaan in het programma Audacity</li>
 
 <li>Voeg de audio toe aan Unity en link het aan de juiste componenten.</li>
 
@@ -203,7 +203,7 @@ sequenceDiagram
 <li>Mocht de audio tekst bevatten klopt de tekst en past de tekst bij de rest van de game / app</li>
 <li>Controleer of de audio aan de naming convention voldoet</li>
 </ul>
-hierbij is het belangerijk om te weten dat connecties tussen componenten, file size en andere dingen gericht op hardware of code door een programmeur of iemand met ervaring word gecontrolleerd daar in tegen kan audio door iedereen worden gecontrolleerd zolang die persoon niet toondoof is. 
+hierbij is het belangerijk om te weten dat connecties tussen componenten, file size en andere dingen gericht op hardware of code door een programmeur of iemand met ervaring word gecontrolleerd. Daar in tegen kan het geluid van de audio door iedereen worden gecontroleerd zolang die persoon niet toondoof is. 
 </li>
 
 <li>Als de pull request is goedgekeurd, kan deze worden gemerged met de 'develop' branch. Als de pull request niet wordt goedgekeurd, dienen de gegeven feedbackpunten te worden verwerkt en moet de 'controleprocedure' opnieuw worden uitgevoerd.</li>
