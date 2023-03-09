@@ -7,6 +7,6 @@ Het concept is om een boswandeling meer interactief te maken voor kinderen tusse
 <li> De laatste minigame moeten de spelers een foto maken van zichzelf. Deze foto word dan opgeslagen zodat je altijd weer kan terugdenken aan dit moment.</li>
 </ul>
 
-Van elke minigame die er is voltooid zal de speler een deel van een code krijgen. Als ze de code compleet is en de speler weer terug is bij het startpunt van de route kunnen zij hier een schatkist openen met een bepaalde beloning erin.
+Van elke minigame die er is voltooid zal de speler een deel van de code krijgen. Als ze de code compleet is en de speler weer terug is bij het startpunt van de route kunnen zij hier een schatkist openen met een bepaalde beloning erin.
 
 ![OnePage](https://user-images.githubusercontent.com/53999981/220583680-0996b4a3-4427-4c37-bbb0-f0c856c6be0b.png)
