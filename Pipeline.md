@@ -43,7 +43,7 @@ De artiest bekijkt of bedenkt wat er gemaakt moet worden en bepaald vervolgens w
 
 </li>
 
-<li>De artiest bepaald in welke volgorde het gemaakt moet wordne in general word de volgende volgorde gebruikt: 
+<li>De artiest bepaald in welke volgorde het gemaakt moet worden in general word de volgende volgorde gebruikt: 
 
 <ul>
 <li>3D Modellen
