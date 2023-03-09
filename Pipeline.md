@@ -13,8 +13,7 @@ Voor de ontwikkeling van so called “art” onderdelen word de volgende pipelin
 #### Volgorde:
 <ol>
 <li>
-De artiest bekijkt of bedenkt wat er gemaakt moet worden en bepaald vervolgens waarin hij of zij dit zal maken in general word de volgende software gebruikt
-
+De artiest bekijkt de trello om te kijken wat er gemaakt moet worden en kiest vervolgens in welke volgorde het gemaakt word in general word de volgende software en order aangehouden maar kan anders indien nodig.
 <ul>
 <li>3D Modellen
 
