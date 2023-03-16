@@ -60,12 +60,13 @@ De artiest bekijkt de trello om te kijken wat er gemaakt moet worden en kiest ve
 <li>2D sprites
 <ul>
 <li>Sprite</li>
-<li>Spritesheet (for animation)</li>
+<li>Spritesheet (voor animatie)</li>
 </ul>
 </li>
 <li>Effecten
 <ul>
-<li>work in progress</li>
+<li>Sprite</li>
+<li>Spritesheet (voor animatie)</li>
 </ul>
 </li>
 </ul>
